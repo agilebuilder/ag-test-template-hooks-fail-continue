@@ -1,0 +1,12 @@
+version: '1.0'
+name: template-hooks-fail-continue
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
+hooks:
+  after_write:
+    scriptType: shell
+    script: "exit 1"
+    errorHandling: continue
